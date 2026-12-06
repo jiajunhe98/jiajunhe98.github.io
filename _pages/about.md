@@ -16,7 +16,7 @@ selected_papers: false
 social: true
 ---
 
-Hello! I’m Jiajun He (何佳峻), third-year PhD student in the [Machine Learning Group](https://mlg.eng.cam.ac.uk/) at the University of Cambridge, supervised by [Prof. José Miguel Hernández-Lobato](https://jmhl.org/). My PhD is fully funded by the [Harding Distinguished Postgraduate Scholarship](https://www.hardingscholars.fund.cam.ac.uk/).
+Hello! I’m Jiajun He (何佳峻), a third-year PhD student in the [Machine Learning Group](https://mlg.eng.cam.ac.uk/) at the University of Cambridge, supervised by [Prof. José Miguel Hernández-Lobato](https://jmhl.org/). I received the [2026 Google PhD Fellowship](https://research.google/programs-and-events/phd-fellowship/recipients/#:~:text=Jiajun%20He%2C%20University%20of%20Cambridge) in Machine Learning and ML Foundations. My PhD is fully funded by the [Harding Distinguished Postgraduate Scholarship](https://www.hardingscholars.fund.cam.ac.uk/).
 
 ### Research
 
