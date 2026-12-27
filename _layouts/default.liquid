@@ -1,3 +1,11 @@
+{% case page.permalink %}
+  {% when '/' %}{% assign academic_page = 'home' %}
+  {% when '/publications/' %}{% assign academic_page = 'papers' %}
+  {% when '/talks/' %}{% assign academic_page = 'talks' %}
+{% endcase %}
+{% if academic_page %}
+  {% include academic.liquid %}
+{% else %}
 <!doctype html>
 <html lang="{{ site.lang }}">
   <!-- Head -->
@@ -75,3 +83,4 @@
     {% include scripts/search.liquid %}
   </body>
 </html>
+{% endif %}

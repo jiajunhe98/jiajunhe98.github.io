@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="{{ site.lang }}" data-style="step">
+  <head>
+    {% include metadata.liquid %}
+    <link rel="canonical" href="{{ page.url | replace: 'index.html', '' | absolute_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/academic.css' | relative_url | bust_file_cache }}">
+    <script>
+      try {
+        const pref = localStorage.getItem("theme");
+        if (pref === "dark" || (pref !== "light" && matchMedia("(prefers-color-scheme: dark)").matches)) {
+          document.documentElement.classList.add("inverse");
+        }
+      } catch (error) {}
+    </script>
+    <script defer src="{{ '/assets/js/academic.js' | relative_url | bust_file_cache }}"></script>
+  </head>
+  <body class="{{ academic_page }}">
+    <div class="wrap">
+      {% include header.liquid %}
+      <main>{{ content }}</main>
+      {% include footer.liquid %}
+    </div>
+    {% if academic_page == 'papers' %}
+      {% include scripts/jquery.liquid %}
+    {% endif %}
+    {% include scripts/analytics.liquid %}
+    {% include scripts/back_to_top.liquid %}
+  </body>
+</html>

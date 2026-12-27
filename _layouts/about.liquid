@@ -12,7 +12,7 @@ layout: default
             loading="eager"
             path=profile_image_path
             class="img-fluid"
-            sizes="150px"
+            sizes="(max-width: 760px) 30vw, 250px"
             alt="Portrait of Jiajun He"
             cache_bust=true
           %}
@@ -37,6 +37,18 @@ layout: default
       </div>
     </header>
 
-    <div class="about-body">{{ content }}</div>
+    <div class="about-body">
+      {% comment %}Keep the Markdown headings and paragraphs together in the two-column grid.{% endcomment %}
+      {% assign parts = content | split: '<h3' %}
+      {% for part in parts %}
+        {% if forloop.first %}
+          {{ part }}
+        {% else %}
+          <section class="part">
+            <h3{{ part | replace_first: '</h3>', '</h3><div>' }}</div>
+          </section>
+        {% endif %}
+      {% endfor %}
+    </div>
   </article>
 </div>
