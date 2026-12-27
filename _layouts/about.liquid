@@ -7,15 +7,17 @@ layout: default
       {% if page.profile and page.profile.image %}
         <div class="about-intro__photo">
           {% assign profile_image_path = page.profile.image | prepend: 'assets/img/' %}
-          {%
-            include figure.liquid
-            loading="eager"
-            path=profile_image_path
-            class="img-fluid"
-            sizes="(max-width: 760px) 30vw, 250px"
-            alt="Portrait of Jiajun He"
-            cache_bust=true
-          %}
+          <figure>
+            <img
+              src="{{ profile_image_path | relative_url | bust_file_cache }}"
+              class="img-fluid"
+              width="1561"
+              height="2081"
+              loading="eager"
+              fetchpriority="high"
+              alt="Portrait of Jiajun He"
+            >
+          </figure>
         </div>
       {% endif %}
 
