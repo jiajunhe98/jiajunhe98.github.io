@@ -11,6 +11,52 @@ description: Invited talks and seminar presentations
 <div class="talks">
 
 <div class="talk">
+  <h3 class="talk__title">Probabilistic Inference for Controlling Diffusion Models</h3>
+  <ul class="talk__events">
+    <li>
+      Generative Modeling &amp; Sampling Seminar, MSR New England
+      <span class="talk__meta"> · September 2026</span>
+    </li>
+  </ul>
+</div>
+
+<div class="talk">
+  <h3 class="talk__title">Free Energy Estimation with Neural Transport on Any State Space</h3>
+  <ul class="talk__events">
+    <li>
+      Generative Modeling &amp; Sampling Workshop, MSR New England
+      <span class="talk__meta"> · August 2026</span>
+    </li>
+  </ul>
+</div>
+
+<div class="talk">
+  <h3 class="talk__title">Diffusion Model Control with Replica Exchange</h3>
+  <ul class="talk__events">
+    <li>
+      Institute of Mathematical Statistics Asia Pacific Rim Meeting (IMS-APRM), CUHK
+      <span class="talk__meta"> · June 2026</span>
+    </li>
+  </ul>
+</div>
+
+<div class="talk">
+  <h3 class="talk__title">FEAT: Free Energy Estimators with Adaptive Transport</h3>
+  <ul class="talk__events">
+    <li>Xaira Therapeutics, London <span class="talk__meta"> · June 2026</span></li>
+    <li>Research Talk at University of Cambridge <span class="talk__meta"> · May 2025</span></li>
+    <li>MIT Valence Labs Starkly Speaking Reading Group <span class="talk__meta"> · May 2025</span></li>
+    <li>
+      Jump Trading / ELLIS CSML Seminar at UCL
+      <span class="talk__meta"> · April 2025</span>
+      · <a class="talk__slide" href="{{ '/assets/pdf/Free-energy-estimation-finalize.pdf' | relative_url }}">slides</a>
+    </li>
+    <li>ByteDance AI Lab <span class="talk__meta"> · April 2025</span></li>
+    <li>Sampling Reading Group at Mila <span class="talk__meta"> · April 2025</span></li>
+  </ul>
+</div>
+
+<div class="talk">
   <h3 class="talk__title">Diffusion Model and Path Space Probabilistic Inference</h3>
   <ul class="talk__events">
     <li>
@@ -53,21 +99,6 @@ description: Invited talks and seminar presentations
       <span class="talk__meta"> · Nov 2025</span>
       · <a class="talk__slide" href="{{ '/assets/pdf/Diffusion_talk.pdf' | relative_url }}">slides</a>
     </li>
-  </ul>
-</div>
-
-<div class="talk">
-  <h3 class="talk__title">FEAT: Free energy Estimators with Adaptive Transport</h3>
-  <ul class="talk__events">
-    <li>
-      Jump Trading / ELLIS CSML Seminar at UCL
-      <span class="talk__meta"> · April 2025</span>
-      · <a class="talk__slide" href="{{ '/assets/pdf/Free-energy-estimation-finalize.pdf' | relative_url }}">slides</a>
-    </li>
-    <li>ByteDance AI Lab <span class="talk__meta"> · April 2025</span></li>
-    <li>Sampling Reading Group at Mila <span class="talk__meta"> · April 2025</span></li>
-    <li>Research Talk at University of Cambridge <span class="talk__meta"> · May 2025</span></li>
-    <li>MIT Valence Labs Starkly Speaking Reading Group <span class="talk__meta"> · May 2025</span></li>
   </ul>
 </div>
 
