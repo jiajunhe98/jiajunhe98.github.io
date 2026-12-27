@@ -45,7 +45,9 @@ layout: default
           {{ part }}
         {% else %}
           <section class="part">
-            <h3{{ part | replace_first: '</h3>', '</h3><div>' }}</div>
+            {% assign section = part | split: '</h3>' %}
+            {{ section.first | prepend: '<h3' | append: '</h3>' }}
+            <div>{{ section[1] }}</div>
           </section>
         {% endif %}
       {% endfor %}
